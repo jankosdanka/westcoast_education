@@ -1,0 +1,46 @@
+@use "variables" as *;
+
+.header {
+  background-color: $color-white;
+  padding: $spacing-md 1.5rem;
+  border-bottom: 1px solid $color-border;
+}
+
+.header__container {
+  max-width: 1400px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.header__logo {
+  justify-self: start;
+
+  font-family: $font-heading;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: $color-primary;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.header__nav a {
+  color: $color-text;
+  font-weight: 500;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: $color-accent;
+  }
+}
+
+.header__container > .btn {
+  justify-self: end;
+}
