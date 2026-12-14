@@ -121,4 +121,49 @@ img {
   border-radius: 20px;
 }
 
+.popular-courses {
+  background-color: #ffffff;
+  padding: 4rem 1.5rem;
+}
+
+.popular-courses__container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.popular-courses__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+.popular-courses__header h2 {
+  font-family: "Manrope", sans-serif;
+  font-size: 2rem;
+  color: #142b45;
+  margin-bottom: 0.5rem;
+}
+.popular-courses__header p {
+  font-family: "Inter", sans-serif;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.popular-courses__link {
+  color: #142b45;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+.popular-courses__link:hover {
+  color: #e97855;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
 /*# sourceMappingURL=style.css.map */

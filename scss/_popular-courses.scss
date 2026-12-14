@@ -1,0 +1,49 @@
+@use "variables" as *;
+
+.popular-courses {
+  background-color: $color-white;
+  padding: 4rem 1.5rem;
+}
+
+.popular-courses__container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.popular-courses__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2rem;
+
+  h2 {
+    font-family: $font-heading;
+    font-size: 2rem;
+    color: $color-primary;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    font-family: $font-body;
+    color: $color-muted;
+    line-height: 1.6;
+  }
+}
+
+.popular-courses__link {
+  color: $color-primary;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: $color-accent;
+  }
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}

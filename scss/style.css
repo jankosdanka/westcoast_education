@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f7f5f0;
+  color: #192b3d;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Manrope", sans-serif;
+  color: #142b45;
+  line-height: 1.2;
+  color: red;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.header {
+  background-color: #ffffff;
+  padding: 1.5rem 1.5rem;
+  border-bottom: 1px solid #e7e8e8;
+}
+
+.header__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.header__logo {
+  justify-self: start;
+  font-family: "Manrope", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #142b45;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.header__nav a {
+  color: #192b3d;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+.header__nav a:hover {
+  color: #e97855;
+}
+
+.header__container > .btn {
+  justify-self: end;
+}
+
+.hero {
+  background-color: #f7f5f0;
+  padding: 5rem 1.5rem;
+}
+
+.hero__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero__content {
+  max-width: 600px;
+}
+
+.hero__content h1 {
+  font-family: "Manrope", sans-serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #142b45;
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
+}
+
+.hero__content p {
+  font-family: "Inter", sans-serif;
+  font-size: 1.1rem;
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.hero__buttons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.hero__image {
+  background-color: #dce8e2;
+  min-height: 400px;
+  border-radius: 20px;
+}
+
+.popular-courses {
+  background-color: #ffffff;
+  padding: 4rem 1.5rem;
+}
+
+.popular-courses__container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.popular-courses__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+.popular-courses__header h2 {
+  font-family: "Manrope", sans-serif;
+  font-size: 2rem;
+  color: #142b45;
+  margin-bottom: 0.5rem;
+}
+.popular-courses__header p {
+  font-family: "Inter", sans-serif;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.popular-courses__link {
+  color: #142b45;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+.popular-courses__link:hover {
+  color: #e97855;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+/*# sourceMappingURL=style.css.map */
