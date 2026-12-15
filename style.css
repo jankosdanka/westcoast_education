@@ -323,7 +323,7 @@ img {
   }
 }
 .cta {
-  background-color: #142b45;
+  background-color: #dce8e2;
   padding: 4rem 1.5rem;
 }
 
@@ -342,13 +342,13 @@ img {
 .cta__content h2 {
   font-family: "Manrope", sans-serif;
   font-size: 2.2rem;
-  color: #ffffff;
+  color: #192b3d;
   margin-bottom: 1rem;
 }
 .cta__content p {
   font-family: "Inter", sans-serif;
   font-size: 1rem;
-  color: #ffffff;
+  color: #192b3d;
   line-height: 1.7;
 }
 
@@ -395,6 +395,103 @@ img {
   flex-shrink: 0;
 }
 
+.footer {
+  background-color: #142b45;
+  color: #ffffff;
+  padding: 4rem 1.5rem 1.5rem;
+}
+
+.footer__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 4rem;
+  padding-bottom: 3rem;
+}
+
+.footer__brand {
+  max-width: 400px;
+}
+.footer__brand p {
+  font-family: "Inter", sans-serif;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.7;
+  margin-top: 1rem;
+}
+
+.footer__logo {
+  display: inline-block;
+  font-family: "Manrope", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+.footer__logo:hover {
+  color: #e97855;
+}
+
+.footer__navigation h3,
+.footer__contact h3 {
+  font-family: "Manrope", sans-serif;
+  font-size: 1.1rem;
+  color: #ffffff;
+  margin-bottom: 1.25rem;
+}
+
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+.footer__links a {
+  color: rgba(255, 255, 255, 0.75);
+  font-family: "Inter", sans-serif;
+  transition: color 0.2s ease;
+}
+.footer__links a:hover {
+  color: #e97855;
+}
+
+.footer__contact p {
+  font-family: "Inter", sans-serif;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.7;
+  margin-bottom: 0.75rem;
+}
+
+.footer__bottom {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+.footer__bottom p {
+  font-family: "Inter", sans-serif;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 768px) {
+  .footer__container {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+  .footer__brand {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 480px) {
+  .footer__container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .footer__brand {
+    grid-column: auto;
+  }
+}
 .btn {
   padding: 1.1rem 2rem;
   border-radius: 16px;
