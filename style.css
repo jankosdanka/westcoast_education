@@ -322,5 +322,82 @@ img {
     height: 280px;
   }
 }
+.cta {
+  background-color: #142b45;
+  padding: 4rem 1.5rem;
+}
+
+.cta__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.cta__content {
+  max-width: 700px;
+}
+.cta__content h2 {
+  font-family: "Manrope", sans-serif;
+  font-size: 2.2rem;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+.cta__content p {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #ffffff;
+  line-height: 1.7;
+}
+
+.cta__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.cta__button span {
+  font-size: 1.3rem;
+  transition: transform 0.2s ease;
+}
+.cta__button:hover span {
+  transform: translateX(5px);
+}
+
+@media (max-width: 768px) {
+  .cta__container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  .cta__content h2 {
+    font-size: 1.8rem;
+  }
+}
+.cta__button {
+  background-color: #e97855;
+  color: #ffffff;
+}
+.cta__button:hover {
+  background-color: #e35428;
+  color: #ffffff;
+}
+
+.cta__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.btn {
+  padding: 1.1rem 2rem;
+  border-radius: 16px;
+}
 
 /*# sourceMappingURL=style.css.map */
