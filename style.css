@@ -166,4 +166,64 @@ img {
   gap: 1.5rem;
 }
 
+.education-areas {
+  background-color: #f7f5f0;
+  padding: 4rem 1.5rem;
+}
+
+.education-areas__container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.education-areas__header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.education-areas__header h2 {
+  font-family: "Manrope", sans-serif;
+  font-size: 2rem;
+  color: #142b45;
+  margin-bottom: 0.75rem;
+}
+.education-areas__header p {
+  font-family: "Inter", sans-serif;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.education-areas__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.education-areas__card {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 20px;
+  border: 1px solid #e7e8e8;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.education-areas__card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+.education-areas__card h3 {
+  font-family: "Manrope", sans-serif;
+  font-size: 1.2rem;
+  color: #142b45;
+  margin-bottom: 0.75rem;
+}
+.education-areas__card p {
+  font-family: "Inter", sans-serif;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.education-areas__icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
 /*# sourceMappingURL=style.css.map */
