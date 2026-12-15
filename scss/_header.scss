@@ -44,3 +44,20 @@
 .header__container > .btn {
   justify-self: end;
 }
+@media (max-width: 768px) {
+  .header__container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .header__nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .header__container > .btn {
+    display: none;
+  }
+}
