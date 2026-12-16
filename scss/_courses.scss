@@ -1,0 +1,106 @@
+@use "variables" as *;
+
+// INTRODUCTION
+.courses-hero {
+  background-color: $color-sage;
+  padding: 5rem 1.5rem;
+  text-align: center;
+}
+
+.courses-hero__container {
+  max-width: 900px;
+  margin: 0 auto;
+
+  h1 {
+    font-family: $font-heading;
+    font-size: 3rem;
+    color: $color-primary;
+    margin-bottom: 1.25rem;
+  }
+
+  p {
+    font-family: $font-body;
+    font-size: 1.1rem;
+    color: $color-text;
+    line-height: 1.7;
+  }
+}
+
+// ALL COURSES
+.all-courses {
+  background-color: $color-background;
+  padding: 5rem 1.5rem;
+}
+
+.all-courses__container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.all-courses__header {
+  margin-bottom: 2.5rem;
+
+  h2 {
+    font-family: $font-heading;
+    font-size: 2rem;
+    color: $color-primary;
+    margin-bottom: 0.75rem;
+  }
+
+  p {
+    font-family: $font-body;
+    color: $color-muted;
+    line-height: 1.6;
+  }
+}
+
+// RESPONSIVE DESIGN
+@media (max-width: 768px) {
+  .courses-hero {
+    padding: 3.5rem 1.5rem;
+  }
+
+  .courses-hero__container h1 {
+    font-size: 2.2rem;
+  }
+
+  .courses-hero__container p {
+    font-size: 1rem;
+  }
+
+  .all-courses {
+    padding: 3rem 1rem;
+  }
+
+  .all-courses__header h2 {
+    font-size: 1.7rem;
+  }
+}
+.course-card {
+  background-color: $color-white;
+  padding: 1.5rem;
+  border-radius: $radius-md;
+  border: 1px solid $color-border;
+
+  h3 {
+    font-family: $font-heading;
+    color: $color-primary;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+  }
+}
+.course-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+@media (max-width: 768px) {
+  .courses-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .courses-grid {
+    grid-template-columns: 1fr;
+  }
+}

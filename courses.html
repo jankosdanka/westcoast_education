@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Våra kurser | Westcoast Education</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <script src="data/courses.js" defer></script>
+    <script src="pages/app.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header__container">
+        <a href="index.html" class="header__logo"> Westcoast Education </a>
+
+        <nav class="header__nav">
+          <a href="index.html">Hem</a>
+          <a href="courses.html">Våra kurser</a>
+          <a href="index.html#about">Om oss</a>
+          <a href="index.html#contact">Kontakt</a>
+        </nav>
+
+        <a href="courses.html" class="btn btn--primary"> Hitta din kurs </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Sidans introduktion -->
+      <section class="courses-hero">
+        <div class="courses-hero__container">
+          <h1>Utforska våra utbildningar</h1>
+
+          <p>
+            Hitta utbildningen som passar dig och ta nästa steg i din personliga
+            och professionella utveckling.
+          </p>
+        </div>
+      </section>
+
+      <!-- Alla kurser -->
+      <section class="all-courses">
+        <div class="all-courses__container">
+          <div class="all-courses__header">
+            <h2>Alla våra kurser</h2>
+
+            <p>
+              Utforska vårt utbud av utbildningar och hitta rätt kurs för dig.
+            </p>
+          </div>
+
+          <!-- Här kommer kurskorten att visas med JavaScript -->
+          <div class="courses-grid" id="courses-container"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+      <!-- Vi återanvänder footerns struktur från index.html -->
+    </footer>
+  </body>
+</html>
