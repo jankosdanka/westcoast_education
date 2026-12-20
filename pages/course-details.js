@@ -22,8 +22,23 @@ const displayCourse = (course) => {
   const courseDescription = document.createElement("p");
   courseDescription.textContent = course.description;
 
+  const courseCategory = document.createElement("p");
+  courseCategory.textContent = `Kategori: ${course.category}`;
+
+  const courseStartDate = document.createElement("p");
+  courseStartDate.textContent = `Startdatum: ${course.startDate}`;
+
+  const courseDuration = document.createElement("p");
+  courseDuration.textContent = `Längd: ${course.duration}`;
+
+  const coursePrice = document.createElement("p");
+  coursePrice.textContent = `Pris: ${course.price.toLocaleString("sv-SE")} kr`;
   courseDetailsContainer.appendChild(courseTitle);
   courseDetailsContainer.appendChild(courseDescription);
+  courseDetailsContainer.appendChild(courseCategory);
+  courseDetailsContainer.appendChild(courseStartDate);
+  courseDetailsContainer.appendChild(courseDuration);
+  courseDetailsContainer.appendChild(coursePrice);
 };
 
 document.addEventListener("DOMContentLoaded", initApp);
