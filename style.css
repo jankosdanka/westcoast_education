@@ -652,5 +652,70 @@ img {
     grid-template-columns: 1fr;
   }
 }
+.admin {
+  background-color: #f7f5f0;
+  min-height: 100vh;
+  padding: 5rem 1.5rem;
+}
+
+.admin__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.admin__header {
+  margin-bottom: 3rem;
+}
+.admin__header h1 {
+  font-family: "Manrope", sans-serif;
+  font-size: 2.5rem;
+  color: #142b45;
+  margin-bottom: 0.75rem;
+}
+.admin__header p {
+  font-family: "Inter", sans-serif;
+  color: #64748b;
+}
+
+.admin__bookings {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 20px;
+  border: 1px solid #e7e8e8;
+}
+.admin__bookings h2 {
+  font-family: "Manrope", sans-serif;
+  color: #142b45;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+#bookings-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+#bookings-container > div {
+  background-color: #f7f5f0;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #e7e8e8;
+}
+#bookings-container > div h3 {
+  font-family: "Manrope", sans-serif;
+  color: #142b45;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+#bookings-container > div p {
+  color: #64748b;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  #bookings-container {
+    grid-template-columns: 1fr;
+  }
+}
 
 /*# sourceMappingURL=style.css.map */
