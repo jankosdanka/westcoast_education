@@ -22,6 +22,9 @@ const displayCourses = (courseList) => {
   <p>Längd: ${course.duration}</p>
   <p>Pris: ${course.price.toLocaleString("sv-SE")} kr</p>
   </div>
+  <a href="course-details.html?id=${course.id}" class="course-card__button">
+  Läs mer
+</a>
 
 `;
     coursesContainer.appendChild(courseCard);
