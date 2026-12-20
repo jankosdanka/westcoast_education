@@ -29,6 +29,21 @@ const handleBooking = (event) => {
   const email = document.querySelector("#email").value;
   const phone = document.querySelector("#phone").value;
 
-  console.log(name, email, phone);
+  const booking = {
+    id: Date.now(),
+    name: name,
+    email: email,
+    phone: phone,
+    courseId: course.id,
+    courseTitle: course.title,
+  };
+
+  const bookings = JSON.parse(localStorage.getItem("bookings")) || [];
+
+  bookings.push(booking);
+
+  localStorage.setItem("bookings", JSON.stringify(bookings));
+  alert("Tack för din bokning!");
+  bookingForm.reset();
 };
 document.addEventListener("DOMContentLoaded", initApp);
