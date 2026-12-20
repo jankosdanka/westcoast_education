@@ -39,6 +39,13 @@ const displayCourse = (course) => {
   courseDetailsContainer.appendChild(courseStartDate);
   courseDetailsContainer.appendChild(courseDuration);
   courseDetailsContainer.appendChild(coursePrice);
+
+  const bookingLink = document.createElement("a");
+  bookingLink.textContent = "Boka kurs";
+  bookingLink.href = `booking.html?id=${course.id}`;
+  bookingLink.classList.add("btn", "btn--primary");
+
+  courseDetailsContainer.appendChild(bookingLink);
 };
 
 document.addEventListener("DOMContentLoaded", initApp);
