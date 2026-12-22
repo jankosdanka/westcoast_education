@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Administration | Westcoast Education</title>
     <link rel="stylesheet" href="style.css" />
+    <script src="data/courses.js" defer></script>
     <script src="pages/admin.js" defer></script>
   </head>
   <body>
@@ -25,6 +26,112 @@
 
             <div id="bookings-container">
               <!-- Bokningarna kommer att visas här -->
+            </div>
+          </section>
+
+          <!-- NY SEKTION: KURSHANTERING -->
+          <section class="admin__courses">
+            <h2>Hantera kurser</h2>
+
+            <form id="add-course-form">
+              <div class="form-group">
+                <label for="course-title">Kursnamn</label>
+                <input
+                  type="text"
+                  id="course-title"
+                  name="course-title"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="course-number">Kursnummer</label>
+                <input
+                  type="text"
+                  id="course-number"
+                  name="course-number"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="course-category">Kategori</label>
+                <input
+                  type="text"
+                  id="course-category"
+                  name="course-category"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="course-start-date">Startdatum</label>
+                <input
+                  type="date"
+                  id="course-start-date"
+                  name="course-start-date"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="course-duration">Längd</label>
+                <input
+                  type="text"
+                  id="course-duration"
+                  name="course-duration"
+                  placeholder="Exempel: 4 veckor"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="course-price">Pris (kr)</label>
+                <input
+                  type="number"
+                  id="course-price"
+                  name="course-price"
+                  min="0"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="course-format">Kursformat</label>
+                <select id="course-format" name="course-format" required>
+                  <option value="">Välj kursformat</option>
+                  <option value="Klassrum">Klassrum</option>
+                  <option value="Distans">Distans</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="course-description">Beskrivning</label>
+                <textarea
+                  id="course-description"
+                  name="course-description"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="course-image">Bildadress</label>
+                <input
+                  type="text"
+                  id="course-image"
+                  name="course-image"
+                  placeholder="assets/images/kurs.jpg"
+                  required
+                />
+              </div>
+
+              <button type="submit" class="btn btn--primary">
+                Lägg till kurs
+              </button>
+            </form>
+
+            <div id="admin-courses-container">
+              <!-- Kurserna kommer att visas här -->
             </div>
           </section>
         </div>
