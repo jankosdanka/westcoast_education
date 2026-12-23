@@ -54,6 +54,26 @@
   }
 }
 
+// COURSE CARD BUTTON
+.course-card__button {
+  display: inline-block;
+  background-color: $color-accent;
+  color: $color-white;
+  padding: 0.8rem 1.5rem;
+  border-radius: $radius-sm;
+  font-family: $font-body;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  margin-top: 1.5rem;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: $color-primary;
+    transform: translateY(-2px);
+  }
+}
+
 // RESPONSIVE DESIGN
 @media (max-width: 768px) {
   .courses-hero {
@@ -93,6 +113,14 @@
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
+}
+
+.course-card__image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: $radius-md;
+  margin-bottom: 1rem;
 }
 @media (max-width: 768px) {
   .courses-grid {

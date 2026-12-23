@@ -606,6 +606,24 @@ img {
   line-height: 1.6;
 }
 
+.course-card__button {
+  display: inline-block;
+  background-color: #e97855;
+  color: #ffffff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  margin-top: 1.5rem;
+  transition: all 0.2s ease;
+}
+.course-card__button:hover {
+  background-color: #142b45;
+  transform: translateY(-2px);
+}
+
 @media (max-width: 768px) {
   .courses-hero {
     padding: 3.5rem 1.5rem;
@@ -640,6 +658,14 @@ img {
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
+}
+
+.course-card__image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
 }
 
 @media (max-width: 768px) {
@@ -715,6 +741,157 @@ img {
 @media (max-width: 768px) {
   #bookings-container {
     grid-template-columns: 1fr;
+  }
+}
+.course-details {
+  background-color: #f7f5f0;
+  min-height: 100vh;
+  padding: 5rem 1.5rem;
+}
+.course-details__container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border: 1px solid #e7e8e8;
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 1rem 2rem;
+  align-items: start;
+}
+.course-details__image {
+  grid-column: 1;
+  grid-row: 1/span 9;
+  width: 100%;
+  height: 350px;
+  object-fit: contain;
+  background-color: #f7f5f0;
+  border-radius: 12px;
+}
+.course-details h1 {
+  grid-column: 2;
+  font-family: "Manrope", sans-serif;
+  font-size: 2.5rem;
+  color: #142b45;
+  margin: 0 0 1rem;
+}
+.course-details p {
+  grid-column: 2;
+  font-family: "Inter", sans-serif;
+  color: #64748b;
+  line-height: 1.7;
+  margin: 0 0 0.75rem;
+}
+.course-details a {
+  grid-column: 2;
+  display: inline-block;
+  margin-top: 1rem;
+  justify-self: start;
+}
+
+@media (max-width: 600px) {
+  .course-details {
+    padding: 2rem 1rem;
+  }
+  .course-details__container {
+    grid-template-columns: 1fr;
+    padding: 1.25rem;
+    gap: 1rem;
+  }
+  .course-details__image {
+    grid-column: 1;
+    grid-row: auto;
+    height: 220px;
+  }
+  .course-details h1 {
+    grid-column: 1;
+    font-size: 1.8rem;
+    margin: 0;
+  }
+  .course-details p {
+    grid-column: 1;
+    margin: 0;
+  }
+  .course-details a {
+    grid-column: 1;
+    margin-top: 1rem;
+  }
+}
+.booking {
+  background-color: #f7f5f0;
+  min-height: 100vh;
+  padding: 5rem 1.5rem;
+}
+.booking__container {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 3rem;
+  background-color: #ffffff;
+  border: 1px solid #e7e8e8;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(20, 43, 69, 0.05);
+}
+.booking__container h1 {
+  font-family: "Manrope", sans-serif;
+  font-size: 2.5rem;
+  color: #142b45;
+  margin-bottom: 0.75rem;
+}
+.booking__container > p {
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+.booking__container h2 {
+  color: #142b45;
+  font-family: "Manrope", sans-serif;
+  font-size: 1.4rem;
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.form-group label {
+  color: #192b3d;
+  font-weight: 600;
+  font-family: "Inter", sans-serif;
+}
+.form-group input {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid #e7e8e8;
+  border-radius: 6px;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #192b3d;
+  background-color: #ffffff;
+}
+.form-group input:focus {
+  outline: none;
+  border-color: #e97855;
+  box-shadow: 0 0 0 3px rgba(233, 120, 85, 0.12);
+}
+
+#booking-form button {
+  width: 100%;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .booking {
+    padding: 2rem 1rem;
+  }
+  .booking__container {
+    padding: 1.5rem;
+  }
+  .booking__container h1 {
+    font-size: 2rem;
   }
 }
 

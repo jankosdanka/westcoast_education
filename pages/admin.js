@@ -45,14 +45,14 @@ const showAllCourses = (allCourses) => {
 
     adminCourseCard.innerHTML = `
     <h3>${course.title}</h3>
-
-    <div class="course-card__info">
-      <p>Kategori: ${course.category}</p>
-    <p>Startdatum: ${course.startDate}</p>
-    <p>Längd: ${course.duration}</p>
-    <p>Pris: ${course.price.toLocaleString("sv-SE")} kr</p>
-    
-    </div>
+<div class="course-card__info">
+  <p>Kursnummer: ${course.courseNumber}</p>
+  <p>Kategori: ${course.category}</p>
+  <p>Startdatum: ${course.startDate}</p>
+  <p>Längd: ${course.duration}</p>
+  <p>Format: ${course.format}</p>
+  <p>Pris: ${course.price.toLocaleString("sv-SE")} kr</p>
+</div>
     <button data-id="${course.id}">Ta bort</button>
     `;
 
