@@ -26,12 +26,14 @@ const handleBooking = (event) => {
   event.preventDefault();
 
   const name = document.querySelector("#name").value;
+  const address = document.querySelector("#address").value;
   const email = document.querySelector("#email").value;
   const phone = document.querySelector("#phone").value;
 
   const booking = {
     id: Date.now(),
     name: name,
+    address: address,
     email: email,
     phone: phone,
     courseId: course.id,

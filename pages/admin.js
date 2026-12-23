@@ -23,6 +23,7 @@ const displayBookings = (bookings) => {
     bookingCard.innerHTML = `
       <h3>${booking.courseTitle}</h3>
       <p>Namn: ${booking.name}</p>
+      <p>Faktureringsadress: ${booking.address}</p>
       <p>E-post: ${booking.email}</p>
       <p>Telefon: ${booking.phone}</p>
     `;
