@@ -3,9 +3,14 @@ const initApp = () => {
   loadCourses();
 };
 const loadCourses = () => {
-  const courseList = courses;
-  displayCourses(courseList);
-  console.log(courseList);
+  const isHomePage = document.querySelector(".popular-courses");
+
+  if (isHomePage) {
+    const popularCourses = courses.slice(0, 3);
+    displayCourses(popularCourses);
+  } else {
+    displayCourses(courses);
+  }
 };
 
 const displayCourses = (courseList) => {
